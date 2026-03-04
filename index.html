@@ -6,57 +6,161 @@
     <style>
         body {
             margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
         }
+
         header {
-            background: #0c3c60;
+            background-color: #0A1F33;
             color: white;
-            padding: 20px;
-            text-align: center;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
-        section {
-            padding: 40px;
-            text-align: center;
+
+        header h1 {
+            margin: 0;
+            font-size: 22px;
+            letter-spacing: 1px;
         }
-        .btn {
-            background: #0c3c60;
+
+        nav a {
             color: white;
-            padding: 12px 25px;
             text-decoration: none;
-            border-radius: 5px;
+            margin-left: 25px;
+            font-size: 14px;
         }
-        footer {
-            background: #222;
+
+        .hero {
+            background: linear-gradient(rgba(10,31,51,0.85), rgba(10,31,51,0.85)), 
+                        url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d');
+            background-size: cover;
+            background-position: center;
             color: white;
             text-align: center;
-            padding: 15px;
+            padding: 120px 20px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: #C8A24D;
+            color: white;
+            padding: 14px 30px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 70px 60px;
+            text-align: center;
+            background: white;
+        }
+
+        .section h3 {
+            font-size: 28px;
+            margin-bottom: 40px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .service-box {
+            padding: 25px;
+            background: #f1f3f6;
+            border-radius: 6px;
+        }
+
+        .service-box h4 {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #0A1F33;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
         }
     </style>
 </head>
 <body>
 
 <header>
-    <h1>SAS Cargo Loading & Unloading Services</h1>
-    <p>Professional Manpower & Warehouse Support in UAE</p>
+    <h1>SAS Cargo Services</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
 </header>
 
-<section>
-    <h2>Reliable. Efficient. Professional.</h2>
-    <p>We provide skilled manpower for cargo loading, unloading, warehouse operations, and logistics support across the UAE.</p>
-    <a href="#" class="btn">Contact Us</a>
+<section class="hero">
+    <h2>Professional Cargo Loading & Warehouse Support</h2>
+    <p>Delivering reliable manpower solutions and logistics support services across the UAE with efficiency, safety, and professionalism.</p>
+    <a href="#" class="btn">Request a Quotation</a>
 </section>
 
-<section style="background:white;">
-    <h2>Our Services</h2>
-    <p>✔ Cargo Loading & Unloading</p>
-    <p>✔ Warehouse Support</p>
-    <p>✔ Packing & Moving</p>
-    <p>✔ Logistics Assistance</p>
+<section class="section">
+    <h3>Our Core Services</h3>
+    <div class="services">
+        <div class="service-box">
+            <h4>Cargo Loading & Unloading</h4>
+            <p>Skilled manpower for safe and efficient handling of goods.</p>
+        </div>
+        <div class="service-box">
+            <h4>Warehouse Operations</h4>
+            <p>Organized storage, sorting, and operational support services.</p>
+        </div>
+        <div class="service-box">
+            <h4>Packing & Logistics Assistance</h4>
+            <p>Secure packing and structured logistics manpower support.</p>
+        </div>
+        <div class="service-box">
+            <h4>Manpower Supply</h4>
+            <p>Flexible workforce solutions tailored to your operational needs.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background:#f5f7fa;">
+    <h3>Why Choose Us</h3>
+    <p>✔ Experienced & Trained Workforce</p>
+    <p>✔ Safety-Compliant Operations</p>
+    <p>✔ On-Time Project Execution</p>
+    <p>✔ Reliable & Cost-Effective Services</p>
 </section>
 
 <footer>
-    <p>© 2026 SAS Cargo Loading & Unloading Services | All Rights Reserved</p>
+    © 2026 SAS Cargo Loading & Unloading Services | United Arab Emirates
 </footer>
 
 </body>
